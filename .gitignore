@@ -11,3 +11,6 @@ portrait-source.*
 *.source.png
 *.source.jpg
 *.source.jpeg
+
+# Claude Code
+.claude/
